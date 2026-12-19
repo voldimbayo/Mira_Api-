@@ -43,9 +43,4 @@ Après clonage : placer les datasets, lancer `model/process_wlasl.py`, puis `mod
 
 ## Documentation
 
-| Fichier | Contenu |
-|---------|---------|
-| `asl-recognition/docs/API.md` | API REST v1 |
-| `asl-recognition/docs/PLAN_ASL_FR.md` | Plan vocabulaire WLASL |
 
-Copier `asl-recognition/.env.example` vers `.env` — **ne jamais committer** `.env`.
