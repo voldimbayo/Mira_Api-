@@ -1,4 +1,4 @@
-# Mira AI — AIEKTalk / GV Tech
+# Mira AI AIEKTalk / GV Tech
 
 Traduction langue des signes américaine (ASL) : reconnaissance temps réel, API REST, site web et synthèse vocale.
 
@@ -8,7 +8,7 @@ Tout le code est dans [`asl-recognition/`](asl-recognition/).
 
 ## Démarrage rapide (local)
 
-**Windows** — à la racine du repo :
+**Windows**  à la racine du repo :
 
 ```powershell
 .\start_api.ps1
